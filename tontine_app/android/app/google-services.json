@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963508052817",
+    "project_id": "tontineapp-a6e9e",
+    "storage_bucket": "tontineapp-a6e9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963508052817:android:b79caa8d5042789846e970",
+        "android_client_info": {
+          "package_name": "com.example.tontine_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCN-EdwbOsjaG5NDvvp_ZJ7WzJEnW0KHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
